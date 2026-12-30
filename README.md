@@ -24,6 +24,12 @@ Każda szkoła dostaje łączną punktację z dwóch części:
 - **Porównanie 2 szkół (A/B)** — zestawienie dwóch wybranych placówek obok siebie.
 - **Warstwy na mapie** — obrysy jezior, parków, lasów, Starego Miasta, obwodów szkolnych oraz sieci dróg rowerowych.
 
+## Geopaczka do QGIS (`poznan_szkoly_podstawowe.gpkg`)
+
+Plik `poznan_szkoly_podstawowe.gpkg` zawiera 14 warstw wektorowych w układzie `EPSG:2177` : szkoły z rankingiem, Top 15, bufory dojścia `800 m` i `1760 m`, linie połączeń do najbliższych przystanków, obwody GEOPOZ, rozdzielone warstwy przyrodnicze (jeziora, parki i lasy, Stare Miasto i atrakcje, sport), przystanki ZTM, drogi i stojaki rowerowe oraz granicę Poznania.
+
+W pliku zapisane są domyślne style warstw oraz gotowy projekt QGIS (`Poznan_Szkoly_Podstawowe`) — wystarczy otworzyć go w QGIS przez **Projekt → Otwórz z → GeoPackage** (lub kliknąć projekt w panelu Przeglądarka).
+
 ## Źródła danych
 
 Wszystkie dane w notatniku są zapisane jawnym tekstem (CSV / GeoJSON / JSON) z podanym źródłem:
